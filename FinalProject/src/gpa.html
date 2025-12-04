@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=5.0" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="gpa.css" />
+    <script src="gpa.js"></script>
+    <title>Home</title>
+  </head>
+  <body class="page-background-wallpaper">
+    <div class="container">
+      <header>
+        <div class="logo">
+          <div class="logo-img"></div>
+        </div>
+        <div class="title">
+          <div class="page-heading">
+            <h1>Computer Science Department</h1>
+          </div>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li>
+              <a href="description.html">Program Description</a>
+            </li>
+            <li><a href="ta.html">TA Application</a></li>
+            <li><a href="gpa.html" class="current">GPA Calculator</a></li>
+          </ul>
+        </div>
+      </header>
+
+      <main>
+        <div class="gpa-container">
+          <h2>Find your GPA!</h2>
+          <p>
+            Enter the number of credit hours for each course, and the letter
+            grade for each of them. At least 2 courses should be entered.
+          </p>
+          <table>
+            <tr>
+              <th></th>
+              <th>Credit Hours</th>
+              <th>Grade</th>
+            </tr>
+            <tr>
+              <td>course 1:</td>
+              <td>
+                <input
+                  type="number"
+                  min="1"
+                  id="credit1"
+                  class="credit-input"
+                />
+              </td>
+              <td>
+                <input
+                  type="text"
+                  maxlength="1"
+                  id="grade1"
+                  class="grade-input"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>Course 2:</td>
+              <td>
+                <input
+                  type="number"
+                  min="1"
+                  id="credit2"
+                  class="credit-input"
+                />
+              </td>
+              <td>
+                <input
+                  type="text"
+                  maxlength="1"
+                  id="grade2"
+                  class="grade-input"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>Course 3:</td>
+              <td>
+                <input
+                  type="number"
+                  min="1"
+                  id="credit3"
+                  class="credit-input"
+                />
+              </td>
+              <td>
+                <input
+                  type="text"
+                  maxlength="1"
+                  id="grade3"
+                  class="grade-input"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>Course 4:</td>
+              <td>
+                <input
+                  type="number"
+                  min="1"
+                  id="credit4"
+                  class="credit-input"
+                />
+              </td>
+              <td>
+                <input
+                  type="text"
+                  maxlength="1"
+                  id="grade4"
+                  class="grade-input"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>Course 5:</td>
+              <td>
+                <input
+                  type="number"
+                  min="1"
+                  id="credit5"
+                  class="credit-input"
+                />
+              </td>
+              <td>
+                <input
+                  type="text"
+                  maxlength="1"
+                  id="grade5"
+                  class="grade-input"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>Avg GPA:</td>
+              <td><input type="number" id="average-gpa" disabled /></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>
+                <button
+                  type="submit"
+                  id="submit-button"
+                  onclick="calculateAvgGrade()"
+                >
+                  Submit
+                </button>
+              </td>
+              <td><button type="reset" onclick="clearAll()">Reset</button></td>
+            </tr>
+          </table>
+        </div>
+      </main>
+
+      <footer>
+        <div class="address">
+          <p>7400 East Drive</p>
+          <p>Montgomery, AL 36117</p>
+          <p>Local: 334-244-3000</p>
+          <p>Toll-Free: 880-227-2649</p>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2025 Aniket Jadhav</p>
+        </div>
+        <div class="socials">
+          <a href="#"><div class="facebook"></div></a>
+          <a href="#"><div class="pintrest"></div></a>
+          <a href="#"><div class="twitter"></div></a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

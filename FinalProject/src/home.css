@@ -1,0 +1,35 @@
+main .home-main-container {
+  padding-top: 20px;
+  padding-bottom: 60px;
+  display: flex;
+  flex-direction: row;
+}
+
+main .home-main-container .left {
+  width: 50%;
+}
+
+main .home-main-container .center {
+  width: 1px;
+  min-height: 1px;
+  background-color: #ff4500;
+  margin: 0 10px;
+}
+
+main .home-main-container .right {
+  width: 50%;
+}
+
+main .home-main-container .box {
+  border-top: 2px solid gray;
+  padding: 25px;
+  padding-top: 0;
+}
+
+main .home-main-container .box:nth-child(3) {
+  border-bottom: 2px solid gray;
+}
+
+main .home-main-container .box h3 {
+  margin: 10px 0;
+}

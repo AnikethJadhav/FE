@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="ta.css" />
+    <title>TA Application</title>
+  </head>
+  <body class="page-background-wallpaper">
+    <div class="container">
+      <header>
+        <div class="logo">
+          <div class="logo-img"></div>
+        </div>
+        <div class="title">
+          <div class="page-heading">
+            <h1>Computer Science Department</h1>
+          </div>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="description.html">Program Description</a></li>
+            <li><a href="ta.html" class="current">TA Application</a></li>
+            <li><a href="gpa.html">GPA Calculator</a></li>
+          </ul>
+        </div>
+      </header>
+
+      <main>
+        <div class="ta-form-container">
+          <form class="ta-form" action="survey_data.html" method="get">
+            <h2>Teaching Assistant Application Form</h2>
+
+            <h3>Applicant information</h3>
+
+            <label>First name:</label>
+            <input type="text" name="first_name" />
+
+            <label>Last name:</label>
+            <input type="text" name="last_name" />
+
+            <label>Student ID:</label>
+            <input type="text" name="student_id" />
+
+            <label>Gender:</label>
+            <span class="gender-options">
+              M <input type="checkbox" name="gender_m" /> F
+              <input type="checkbox" name="gender_f" /> </span
+            ><br />
+
+            <label>GPA:</label>
+            <input type="text" name="gpa" class="gpa-field" /><br />
+
+            <label>Comments:</label>
+            <textarea name="comments" rows="5"></textarea>
+
+            <p class="thankyou">Thank you for completing the application!</p>
+
+            <div class="buttons">
+              <button type="submit">Submit</button>
+              <button type="reset">Reset</button>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <footer>
+        <div class="address">
+          <p>7400 East Drive</p>
+          <p>Montgomery, AL 36117</p>
+          <p>Local: 334-244-3000</p>
+          <p>Toll-Free: 880-227-2649</p>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2025 Aniket Jadhav</p>
+        </div>
+        <div class="socials">
+          <a href="#"><div class="facebook"></div></a>
+          <a href="#"><div class="pintrest"></div></a>
+          <a href="#"><div class="twitter"></div></a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

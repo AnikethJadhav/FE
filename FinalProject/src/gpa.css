@@ -1,0 +1,35 @@
+main {
+  padding: 40px;
+}
+
+.gpa-container {
+  text-align: center;
+  border-top: 2px solid gray;
+  border-bottom: 2px solid gray;
+  border-left: 2px solid #ff4500;
+  border-right: 2px solid #ff4500;
+}
+
+.gpa-container h2 {
+  margin: 10px;
+}
+
+table {
+  margin: 10px 0 10px 25%;
+  border-collapse: separate;
+  border-spacing: 50px 25px;
+}
+
+table th,
+table td {
+  padding: 5px;
+  margin: 5px;
+}
+
+input {
+  width: 60px;
+}
+
+table button {
+  padding: 8px 16px;
+}

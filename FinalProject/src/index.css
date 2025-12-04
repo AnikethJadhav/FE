@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body.page-background-wallpaper {
+  background-image: url("../styles/aum3.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 120vh;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  border: 2px solid black;
+}
+
+header {
+  display: flex;
+  width: 100%;
+  height: 120px;
+}
+
+header .logo {
+  width: 120px;
+  height: 100%;
+  background-color: white;
+  border-bottom: 2px solid black;
+  border-right: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header .logo .logo-img {
+  width: 80%;
+  height: 80%;
+  background-image: url("../images/logo.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+header .title {
+  flex-grow: 1;
+  background-image: linear-gradient(to right, #f3cabb, #ff4500);
+}
+
+header .title .page-heading {
+  text-align: center;
+  padding-top: 10px;
+  height: 57.5%;
+}
+
+header ul {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  background-color: black;
+}
+
+header ul li {
+  list-style: none;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+  display: block;
+  padding: 15px 30px;
+}
+
+header ul li a:hover {
+  background-color: #5b5a5a;
+}
+
+header .current {
+  color: #ff4500 !important;
+}
+
+footer {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid black;
+  border-top: 2px solid black;
+  background-color: #ff4500;
+}
+
+footer .address {
+  flex-grow: 1;
+  padding-left: 1.5rem;
+}
+
+footer .copyright {
+  flex-grow: 4;
+  text-align: center;
+}
+
+footer .socials {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 5px;
+}
+
+footer .socials .twitter {
+  width: 30px;
+  height: 30px;
+  background-image: url("../images/twitter-social-network-logo-.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+footer .socials .pintrest {
+  width: 30px;
+  height: 30px;
+  background-image: url("../images/pinterest-logo.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+footer .socials .facebook {
+  width: 30px;
+  height: 30px;
+  background-image: url("../images/facebook-social-network-logo.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+main {
+  background-color: #d4d3d3;
+}
